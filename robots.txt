@@ -1,0 +1,3 @@
+# Crawlers can read the X-Robots-Tag on proposals; the pages themselves are not indexed.
+User-agent: *
+Allow: /

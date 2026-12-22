@@ -1,0 +1,8 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: SAMEORIGIN
+/demos
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
+/demos/*
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
